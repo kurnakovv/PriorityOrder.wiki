@@ -77,5 +77,5 @@ Name: 'Willow', Category: 'None'
 ```
 You can also do this with another types, for example `enum`, `int`, etc...
 
-More code examples [here](https://github.com/kurnakovv/PriorityOrder/blob/main/tests/PriorityOrder.UnitTests/PriorityEnumerableTests)
+More code examples [here](https://github.com/kurnakovv/PriorityOrder/blob/main/tests/PriorityOrder.UnitTests/PriorityEnumerableTests.cs)
 
