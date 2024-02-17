@@ -64,7 +64,16 @@ IEnumerable<string> priorities = new List<string>()
 var result = source.OrderByPriority(x => x.Category, priorities).ToList();
 
 // result:
-
+Name: 'Huxley', Category: 'First category'
+Name: 'Lev', Category: 'First category'
+Name: 'Willow', Category: 'First category'
+Name: 'Bob', Category: 'Second category'
+Name: 'Max', Category: 'Second category'
+Name: 'Ruby', Category: 'Second category'
+Name: 'Tom', Category: 'Third category'
+Name: 'Sutton', Category: 'Third category'
+Name: 'Jack', Category: 'Third category'
+Name: 'Willow', Category: 'None'
 ```
 More code examples [here](https://github.com/kurnakovv/PriorityOrder/blob/main/tests/PriorityOrder.UnitTests/PriorityEnumerableTests)
 
