@@ -26,10 +26,45 @@ IOrderedEnumerable<TSource> OrderByPriority<TSource, TKey>(
 New ordered enumerable by `priorities`.
 
 # Code examples
+String's
 ```cs
 // Simple code example
 var types = new string[] { "SUPER LOW", "LOW", "HIGH", "SUPER SUPER LOW", "MEDIUM" };
 var output = types.OrderByPriority(x => x, new string[] { "HIGH", "MEDIUM", "LOW" }).ToArray();
 // output: "HIGH", "MEDIUM", "LOW", "SUPER LOW", "SUPER SUPER LOW"
+```
+String property
+```cs
+public class Driver
+{
+    public string Name { get; set; }
+    public string Category { get; set; }
+}
+
+IEnumerable<Driver> source = new List<Driver>
+{
+    new Driver() { Name = "Bob", Category = "Second category" },
+    new Driver() { Name = "Huxley", Category = "First category" },
+    new Driver() { Name = "Tom", Category = "Third category" },
+    new Driver() { Name = "Sutton", Category = "Third category" },
+    new Driver() { Name = "Lev", Category = "First category"  },
+    new Driver() { Name = "Max", Category = "Second category" },
+    new Driver() { Name = "Willow", Category = "None" },
+    new Driver() { Name = "Jack", Category = "Third category" },
+    new Driver() { Name = "Ruby", Category = "Second category" },
+    new Driver() { Name = "Willow", Category = "First category"  },
+};
+IEnumerable<string> priorities = new List<string>() 
+{ 
+    "First category", 
+    "Second category", 
+    "Third category" 
+};
+
+var result = source.OrderByPriority(x => x.Category, priorities).ToList();
+
+// result:
 
 ```
+More code examples [here](https://github.com/kurnakovv/PriorityOrder/blob/main/tests/PriorityOrder.UnitTests/PriorityEnumerableTests)
+
