@@ -1,0 +1,1 @@
+- PriorityEnumerable.OrderByPriority(IEnumerable priorities)
