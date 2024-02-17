@@ -75,5 +75,7 @@ Name: 'Sutton', Category: 'Third category'
 Name: 'Jack', Category: 'Third category'
 Name: 'Willow', Category: 'None'
 ```
+You can also do this with another types, for example `enum`, `int`, etc...
+
 More code examples [here](https://github.com/kurnakovv/PriorityOrder/blob/main/tests/PriorityOrder.UnitTests/PriorityEnumerableTests)
 
